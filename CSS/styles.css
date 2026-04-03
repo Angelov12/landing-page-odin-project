@@ -154,12 +154,16 @@ p{
     
 }
 
+.main{
+    padding: 16px;
+}
+
 .main-title, h4 {
     color: #d9e0fb;
 
 }
 .main-title p{
-    margin-top: 10gitpx;
+    margin-top: 10px;
 }
 .main-title{
     text-align: center;
