@@ -11,7 +11,10 @@ body{
   box-sizing: border-box;
   
 }
+p{
+        color: #94a3b8;
 
+}
 .header {
   font-family: "Plus Jakarta Sans", sans-serif;
   display: flex;
@@ -19,7 +22,6 @@ body{
   align-items: center;
   padding: 20px 16px;
   background-color: #020617;
-  color: white;
   
 }
 .logo {
@@ -48,7 +50,7 @@ body{
 }
 .get-started {
   background-color: #a5b4fc; /* Color exacto aproximado */
-  padding: 12px 28px;
+  padding: 10px 20px;
   border: none;
   border-radius: 12px;
   cursor: pointer;
@@ -113,7 +115,8 @@ body{
 }
 .hero-info p{
     font-size: 16px;
-    margin-bottom: 18px;
+    margin-bottom: 20px;
+    color: #94a3b8;
 }
 .hero-section-buttons{
     display: flex;
@@ -148,4 +151,48 @@ body{
     height: 274px;
     width: 426px;
     
+    
+}
+
+.main-title, h4 {
+    color: #d9e0fb;
+
+}
+.main-title p{
+    margin-top: 10gitpx;
+}
+.main-title{
+    text-align: center;
+    width: 480px;
+    margin: 40px auto;
+}
+.main-cards{
+    display: flex;
+    justify-content: space-evenly;
+}
+.card{
+    width: 280px;
+    background-color: #0f1a32;
+    padding: 30px;
+}
+.card-icon-bg{
+    background-color: #1f2846;
+    width: 30px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    color: #9f9df4;
+    margin-bottom: 20px;
+}
+.card-icon-bg svg{
+    width:  18px;
+}
+.card-text h4{
+    margin-bottom: 10px;
+}
+.card-text{
+    font-size: 15px;
 }
