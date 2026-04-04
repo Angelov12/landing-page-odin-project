@@ -11,7 +11,7 @@ body{
   box-sizing: border-box;
   
 }
-p{
+p {
         color: #94a3b8;
 
 }
@@ -254,3 +254,33 @@ background-color: #070f21;
  .call-to-action-btn a{
     text-decoration: none;
  }
+ .footer{
+    background-color: #020617;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ }
+ .footer-inf{
+    width: 320px;
+ }
+ .footer-inf h4{
+    font-size: 19px;
+    margin-bottom: 10px;
+ }
+ .footer-inf p{
+    font-size: 14px;
+ }
+ .footer-nav{
+    display: flex;
+    gap: 10px;
+ }
+ .footer-nav a{
+    text-decoration: none;
+            color: #94a3b8;
+            font-size: 14px;
+
+ }
+.footer-rights{
+    font-size: 14px;
+}
