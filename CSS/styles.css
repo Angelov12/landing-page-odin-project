@@ -39,6 +39,8 @@ p{
   gap: 16px;
   color: #94a3b8;
   font-weight: 500;
+    cursor: pointer;
+
 }
 .nav-item-current {
   border-bottom: 2px solid #5a69d6;
@@ -218,3 +220,37 @@ background-color: #070f21;
 .quote p{
     font-size: 15gpx;
 }
+
+.call-to-action{
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ .call-to-action-container{
+    background-color: #16213b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 770px;
+    padding: 40px;
+    border-radius: 8px;
+ }
+ .call-to-action-text{
+    width: 380px;
+ }
+ .call-to-action-text h2{
+    color: #dee5ff;
+    margin-bottom: 10px;
+ }
+ .call-to-action-btn{
+      background-color: #a5b4fc; /* Color exacto aproximado */
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  outline: none;
+ }
+ .call-to-action-btn a{
+    text-decoration: none;
+ }
